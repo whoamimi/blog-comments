@@ -1,0 +1,8 @@
+{
+  "origins": ["https://whoamimi.me"],
+  "originsRegex": [
+    "^https://mimis-blog-[a-z0-9-]+-whoamimis-projects\\.vercel\\.app$",
+    "^http://localhost:[0-9]+$"
+  ],
+  "defaultCommentOrder": "oldest"
+}
